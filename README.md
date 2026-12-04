@@ -24,7 +24,7 @@
 - **HTML5:** لبناء هيكل الصفحات (5 صفحات مترابطة).
 - **CSS3:** للتنسيق، التصميم المتجاوب، والحركات (Animations & Transitions) باستخدام CSS Variables و Flexbox/Grid.
 - **JavaScript (Vanilla):** لإضافة التفاعلية، معالجة الأحداث (Events)، التحقق من النماذج (DOM Manipulation)، وإدارة الجداول والمعرض.
-- **Google Fonts & FontAwesome:** (إن وجدت) لتحسين الخطوط والأيقونات.
+
 
 ## 📂 هيكل المشروع (Project Structure)
 
